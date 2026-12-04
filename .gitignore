@@ -1,19 +1,14 @@
-# dependências e build
 node_modules/
 dist/
 *.tsbuildinfo
 
-# variáveis de ambiente (o .env.example vai para o Git)
 .env
 
-# banco SQLite local
 *.sqlite
 *.sqlite-journal
 
-# material do curso e arquivos locais
 aulas/
 
-# sistema / editor
 .DS_Store
 Thumbs.db
 .vscode/
